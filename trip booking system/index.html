@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Smart Trip Planner</h1>
+        <form id="tripForm">
+            <label>Start Location:</label>
+            <input type="text" id="start" required>
+
+            <label>Destination:</label>
+            <input type="text" id="destination" required>
+
+            <label>Number of Stops (optional, comma-separated):</label>
+            <input type="text" id="stops">
+
+            <label>Number of People:</label>
+            <input type="number" id="people" min="1" value="1" required>
+
+            <label>Solo or Group:</label>
+            <select id="tripType">
+                <option value="solo">Solo</option>
+                <option value="group">Group</option>
+            </select>
+
+            <label>Travel Mode:</label>
+            <select id="mode">
+                <option value="bus">Bus</option>
+                <option value="car">Car</option>
+                <option value="train">Train</option>
+            </select>
+
+            <label>Number of Days:</label>
+            <input type="number" id="days" min="1" value="1" required>
+
+            <button type="submit">Generate Trip</button>
+        </form>
+
+        <div id="tripOutput" class="trip-output"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
